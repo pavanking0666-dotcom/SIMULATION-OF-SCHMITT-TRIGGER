@@ -1,3 +1,6 @@
+# NAME : PAVAN KUMAR GM
+# REG NO : 212225060194
+
 # SIMULATION-OF-SCHMITT-TRIGGER
 
 ## SIMULATION OF SCHMITT TRIGGER USING OP-AMP
@@ -19,7 +22,12 @@
 
 ## SIMULATION OUTPUT:
 
+<img width="1912" height="857" alt="image" src="https://github.com/user-attachments/assets/65831d41-105a-4b2b-9c17-c88e1c639eb9" />
 
+
+## RESULT :
+
+Thus the LT-SPICE tool has been studied and Schmitt trigger circuit is simulated.
 
 
 
